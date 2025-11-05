@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.control.*?>
+<VBox xmlns="http://javafx.com/javafx" xmlns:fx="http://javafx.com/fxml"
+      fx:controller="org.example.hotelgui.controller.ChatController" spacing="10" style="-fx-padding:15;">
+    <HBox spacing="10">
+        <Label text="Digite su nombre"/>
+        <TextField fx:id="txtNombre" promptText="Tu nombre"/>
+        <Button fx:id="btnConectar" text="Conectar" onAction="#onConnect"/>
+    </HBox>
+    <TextArea fx:id="txtArea" editable="false" prefHeight="400"/>
+    <HBox spacing="10">
+        <TextField fx:id="txtInput" promptText="Escribe un mensaje o /registrar ..."/>
+        <Button text="Enviar" onAction="#onSend"/>
+    </HBox>
+</VBox>
